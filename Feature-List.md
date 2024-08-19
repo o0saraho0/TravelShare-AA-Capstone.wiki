@@ -12,7 +12,9 @@ Logged-in users can create, view and delete their replies
 4. Favorites
 Logged-in users can add itineraries to favorites and remove them from favorites
 
+
 Bonus Features
+
 5. Logged-in users can follow and unfollow other users to see their travel itineraries
 
 
