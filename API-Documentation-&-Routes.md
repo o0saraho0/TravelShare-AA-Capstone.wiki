@@ -32,16 +32,16 @@
 * Delete itinerary: /itineraries/:itinerariesId "DELETE"
 
 ## Review
-Get all reviews by itinerary Id: /itineraries/:itinerariesId/reviews "GET"
-Create a review: /itineraries/:itinerariesId/reviews "POST"
-Edit a review: /reviews/:reviewId "PUT"
-Delete a review: /reviews/:reviewId "DELETE"
+* Get all reviews by itinerary Id: /itineraries/:itinerariesId/reviews "GET"
+* Create a review: /itineraries/:itinerariesId/reviews "POST"
+* Edit a review: /reviews/:reviewId "PUT"
+* Delete a review: /reviews/:reviewId "DELETE"
 
 ## Favorites
-Get favs of current user: /favorites/current "GET"
-Add fav: /favorites "POST"
-Delete fav: /favorites/:favoriteId "DELETE"
+* Get favs of current user: /favorites/current "GET"
+* Add fav: /favorites "POST"
+* Delete fav: /favorites/:favoriteId "DELETE"
 
 ## Images
-Edit itinerary image: /itinerary-image/:imageId "PUT"
-Delete itinerary image: /itinerary-image/:imageId "DELETE"
+* Edit itinerary image: /itinerary-image/:imageId "PUT"
+* Delete itinerary image: /itinerary-image/:imageId "DELETE"
