@@ -18,4 +18,7 @@ Logged-in users can add itineraries to their favorites
 ### 5. Follows
 Logged-in users can follow and unfollow other users to see their travel itineraries
 
+### 6. Search and Sort
+Logged-in users can search travel itineraries by name and sort them by days 
+
 
