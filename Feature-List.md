@@ -1,20 +1,21 @@
-MVP's Feature List
+## MVP's Feature List
 
-1. Posts
+### 1. Posts
 Logged-in users can create, view, edit and delete their travel itineraries
 
-2. Comments
+### 2. Comments
 Logged-in users can create, view, edit and delete their comments
 
-3. Replies
+### 3. Replies
 Logged-in users can create, view and delete their replies
 
-4. Favorites
+### 4. Favorites
 Logged-in users can add itineraries to favorites and remove them from favorites
 
 
-Bonus Features
+## Bonus Features
 
-5. Logged-in users can follow and unfollow other users to see their travel itineraries
+### 5. Follows
+Logged-in users can follow and unfollow other users to see their travel itineraries
 
 
