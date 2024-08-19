@@ -21,52 +21,84 @@ As an unregistered and unauthorized user, I would like an easy to find and clear
 As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 * While on any page of the site:
 > - I can log out of my account and be redirected to a page displaying recent FauxTweets. So that I can easily log out to keep my information secure.
-1. FauxTweets
-Create FauxTweets
-As a logged in user, I want to be able to post new FauxTweets.
-When I'm on the /new-fauxtweet page:
-I can write and submit a new FauxTweet.
-So that I can share my thoughts and memes with my friends.
-Viewing FauxTweets
-As a logged in or logged out user, I want to be able to view a selection of the most recent FauxTweets.
 
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted FauxTweets.
-So that I can read and interact with the thoughts and memes of my friends.
-As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
 
-When I'm on the /fauxtweets/:id page:
-I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
-Updating FauxTweets
-As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to FauxTweets I have posted.
-So that I can fix any errors I make in my FauxTweets.
-Deleting FauxTweets
-As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a FauxTweet I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
-2. Comments
-Create Comments
-As a logged in user, I want to be able to post new comments.
-When I'm on the /fauxtweets page:
-I should be able to click on the "create comment" button.
-I can write and submit a new comment on a FauxTweet.
-So that I can share my comments with my friends about that FauxTweet.
-Viewing Comments
-As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted comments.
-So that I can read and interact with the thoughts and memes of my friends.
-Updating Comments
-As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to comments that I have posted.
-So that I can fix any errors I make in my comments.
-Deleting Comments
-As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+# 1. Posts
+
+## Create Travel Itineraries
+As a logged-in user, I want to be able to create new travel itineraries.
+* When I'm on the /itineraries/new page:
+> - I can write and submit a new itinerary.
+> - So that I can share my travel plans with others.
+
+## View Travel Itineraries
+As a logged-in or logged-out user, I want to be able to view a list of travel itineraries.
+* When I'm on the /itineraries page:
+> - I can view a list of itineraries created by users.
+> - So that I can explore travel ideas and get inspiration.
+
+## Edit Travel Itineraries
+As a logged-in user, I want to be able to edit my travel itineraries.
+* When I'm on the /itineraries/current page:
+> - I can click "Edit" to make changes to my itineraries.
+> - So that I can update my travel plans.
+
+## Delete Travel Itineraries
+As a logged-in user, I want to be able to delete my travel itineraries.
+* When I'm on the /itineraries/current page:
+> - I can click "Delete" to remove an itinerary I posted.
+> - So that I can remove outdated or unwanted itineraries.
+
+
+# 2. Comments
+
+## Create Comments
+As a logged-in user, I want to post new comments on itineraries.
+* When I'm on the /itineraries/itineraryId page:
+> - I can write and submit a comment on a travel itinerary.
+> - So that I can share my thoughts and feedback on the itinerary.
+
+## View Comments
+As a logged-in or logged-out user, I want to view comments on a travel itinerary.
+* When I'm on the /itineraries/itineraryId page:
+> - I can read the comments posted by other users.
+> - So that I can see what others think about the itinerary.
+
+## Edit Comments
+As a logged-in user, I want to edit my comments on travel itineraries.
+* When I'm on the /itineraries/itineraryId page:
+> - I can click "Edit" to make changes to my comments.
+> - So that I can correct or update my feedback.
+
+## Delete Comments
+As a logged-in user, I want to delete my comments on travel itineraries.
+* When I'm on the /itineraries/itineraryId page:
+> - I can click "Delete" to remove a comment I posted.
+> - So that I can retract my feedback if necessary.
+
+# 3. Replies
+
+## Create Replies
+As a logged-in user, I want to reply to comments on itineraries.
+* When I'm on the /itineraries/itineraryId page:
+> - I can write and submit a reply to a comment.
+> - So that I can engage in discussions about the itinerary.
+
+## View Replies
+As a logged-in or logged-out user, I want to view replies to comments on itineraries.
+* When I'm on the /itineraries/itineraryId page:
+> - I can see the replies to comments.
+> - So that I can follow the conversation around an itinerary.
+
+## Delete Replies
+As a logged-in user, I want to delete my replies to comments on itineraries.
+* When I'm on the /itineraries/itineraryId page:
+> - I can click "Delete" to remove a reply I posted.
+> - So that I can retract my response if necessary.
+
+# 4. Favorites
+## Add to Favorites
+As a logged-in user, I want to add itineraries to my favorites.
+* When I'm on the /itineraries/itineraryId page:
+> - I can click a "Favorite" button to save the itinerary to my favorites list.
+> - So that I can easily access itineraries I like.
