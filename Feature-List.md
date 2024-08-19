@@ -7,10 +7,10 @@ Logged-in users can create, view, edit and delete their travel itineraries
 Logged-in users can create, view, edit and delete their comments
 
 ### 3. Replies
-Logged-in users can create, view and delete their replies
+Logged-in users can create, view and delete their replies for the comments
 
 ### 4. Favorites
-Logged-in users can add itineraries to favorites and remove them from favorites
+Logged-in users can add itineraries to their favorites
 
 
 ## Bonus Features
