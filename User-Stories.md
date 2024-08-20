@@ -114,7 +114,13 @@ As a logged-in user, I want to delete my comments on travel itineraries.
 As a logged-in user, I want to add itineraries to my collection.
 * When I'm on the /itineraries/itineraryId page:
 > - I can click a "Add to Collection" button to save the itinerary to my collection list.
+
+## View Collection
+As a logged-in user, I want to see my collection.
+* When I'm on the /collections/current page:
+> - I can view all the itineraries in my collection list.
 > - So that I can easily access itineraries I like.
+
 ## Remove from Collection
 * When I'm on the /collections/current page:
 > - I can click a "Remove" button to delete the itinerary from my collection list.
