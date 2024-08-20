@@ -1,19 +1,19 @@
 ## MVP Feature List
 
-### 1. Posts
+### 1. Itineraries (full CRUD)
 Logged-in users can create, view, edit and delete their travel itineraries
 
-### 2. Comments
-Logged-in users can create, view, edit and delete their comments
-
-### 3. Collections
-Logged-in users can add itineraries to their collections
+### 2. Activities (full CRUD)
+Logged-in users can create, view, edit and delete their daily activities
 
 
 ## GreenLit Feature List
 
-### 4. Replies
-Logged-in users can create, view and delete their replies for the comments
+### 3. Comments (full CRUD)
+Logged-in users can create, view, edit and delete their comments
+
+### 4. Collections (3/4 CRUD)
+Logged-in users can add itineraries to their collection
 
 
 ## Bonus Features
