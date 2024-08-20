@@ -6,8 +6,8 @@ Logged-in users can create, view, edit and delete their travel itineraries
 ### 2. Comments
 Logged-in users can create, view, edit and delete their comments
 
-### 3. Favorites
-Logged-in users can add itineraries to their favorites
+### 3. Collections
+Logged-in users can add itineraries to their collections
 
 
 ## GreenLit Feature List
