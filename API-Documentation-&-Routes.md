@@ -10,10 +10,11 @@
 * View my own itineraries: /itineraries/current
 * Create new itinerary: /itineraries/new "POST"
 * Edit itinerary: /itineraries/:itinerariesId/edit "PUT"
-* Delete itinerary: /itineraries/:itinerariesId "DELETE"
+* Delete itinerary: /itineraries/:itinerariesId/delete "DELETE"
 
 ## Favorites Manage
 * View my own favorites: /favorites/current
+
 
 # Backend Routes
 *** All routes will be prefixed with /api ***
