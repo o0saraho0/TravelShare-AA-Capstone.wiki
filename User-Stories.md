@@ -23,6 +23,8 @@ As a logged in user, I want to log out via an easy to find log out button on the
 > - I can log out of my account and be redirected to a page displaying recent FauxTweets. So that I can easily log out to keep my information secure.
 
 
+***
+
 *** For MVP ***
 
 # 1. Itineraries
@@ -75,6 +77,8 @@ As a logged-in user, I want to be able to delete my daily activities.
 > - I can click "Delete" to remove an activity I posted.
 
 
+***
+
 *** For Green-lit ***
 
 # 3. Comments
@@ -111,5 +115,6 @@ As a logged-in user, I want to add itineraries to my collection.
 * When I'm on the /itineraries/itineraryId page:
 > - I can click a "Add to Collection" button to save the itinerary to my collection list.
 > - So that I can easily access itineraries I like.
+## Remove from Collection
 * When I'm on the /collections/current page:
 > - I can click a "Remove" button to delete the itinerary from my collection list.
