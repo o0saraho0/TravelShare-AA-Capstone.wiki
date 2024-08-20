@@ -23,7 +23,9 @@ As a logged in user, I want to log out via an easy to find log out button on the
 > - I can log out of my account and be redirected to a page displaying recent FauxTweets. So that I can easily log out to keep my information secure.
 
 
-# 1. Posts
+*** For MVP ***
+
+# 1. Itineraries
 
 ## Create Travel Itineraries
 As a logged-in user, I want to be able to create new travel itineraries.
@@ -50,7 +52,32 @@ As a logged-in user, I want to be able to delete my travel itineraries.
 > - So that I can remove outdated or unwanted itineraries.
 
 
-# 2. Comments
+# 2. Activities (nested under itinerary)
+
+## Create Daily Activities
+As a logged-in user, I want to be able to create daily activities.
+* When I'm on the /itineraries/:itineraryId activities new page:
+> - I can write and submit a new activity.
+
+## View Daily Activities
+As a logged-in or logged-out user, I want to be able to view a list of daily activities.
+* When I'm on the /itineraries/:itineraryId page:
+> - I can view a list of activities created by users.
+
+## Edit Daily Activities
+As a logged-in user, I want to be able to edit my daily activities.
+* When I'm on the /itineraries/:itineraryId page:
+> - I can click "Edit" to make changes to my activities.
+
+## Delete Daily Activities
+As a logged-in user, I want to be able to delete my daily activities.
+* When I'm on the /itineraries/:itineraryId page:
+> - I can click "Delete" to remove an activity I posted.
+
+
+*** For Green-lit ***
+
+# 3. Comments
 
 ## Create Comments
 As a logged-in user, I want to post new comments on itineraries.
@@ -76,29 +103,13 @@ As a logged-in user, I want to delete my comments on travel itineraries.
 > - I can click "Delete" to remove a comment I posted.
 > - So that I can retract my feedback if necessary.
 
-# 3. Replies
-
-## Create Replies
-As a logged-in user, I want to reply to comments on itineraries.
-* When I'm on the /itineraries/itineraryId page:
-> - I can write and submit a reply to a comment.
-> - So that I can engage in discussions about the itinerary.
-
-## View Replies
-As a logged-in or logged-out user, I want to view replies to comments on itineraries.
-* When I'm on the /itineraries/itineraryId page:
-> - I can see the replies to comments.
-> - So that I can follow the conversation around an itinerary.
-
-## Delete Replies
-As a logged-in user, I want to delete my replies to comments on itineraries.
-* When I'm on the /itineraries/itineraryId page:
-> - I can click "Delete" to remove a reply I posted.
-> - So that I can retract my response if necessary.
 
 # 4. Collections
+
 ## Add to Collection
 As a logged-in user, I want to add itineraries to my collection.
 * When I'm on the /itineraries/itineraryId page:
 > - I can click a "Add to Collection" button to save the itinerary to my collection list.
 > - So that I can easily access itineraries I like.
+* When I'm on the /collections/current page:
+> - I can click a "Remove" button to delete the itinerary from my collection list.
