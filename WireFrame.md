@@ -1,12 +1,11 @@
 Landing Page
 
-<img width="1076" alt="Screenshot 2024-08-19 at 3 49 54 PM" src="https://github.com/user-attachments/assets/3050efc3-d113-4443-ac45-e9f5692cd302">
+<img width="1021" alt="Screenshot 2024-08-20 at 10 13 06 AM" src="https://github.com/user-attachments/assets/cdefbf66-8b95-4641-a497-03d70f835db2">
 
 Itinerary List
 
-<img width="1201" alt="Screenshot 2024-08-19 at 4 03 09 PM" src="https://github.com/user-attachments/assets/226fbac0-840d-4820-8aea-98d58e32096e">
-
+<img width="1022" alt="Screenshot 2024-08-20 at 10 13 16 AM" src="https://github.com/user-attachments/assets/618f9380-02c2-4493-9eac-873f1f2afdbb">
 
 Detail Page
 
-<img width="1345" alt="Screenshot 2024-08-19 at 3 51 21 PM" src="https://github.com/user-attachments/assets/46d246c2-31af-4611-82ca-802273a295b6">
+<img width="1020" alt="Screenshot 2024-08-20 at 10 13 24 AM" src="https://github.com/user-attachments/assets/27d7f322-5a44-4d03-b2e9-cd9514b147e2">
