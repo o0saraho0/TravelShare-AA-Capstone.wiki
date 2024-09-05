@@ -1,13 +1,25 @@
-Landing Page
+Landing Page - Signed Out
 
-<img width="1021" alt="Screenshot 2024-08-20 at 10 13 06 AM" src="https://github.com/user-attachments/assets/cdefbf66-8b95-4641-a497-03d70f835db2">
+![landing-signed-out](https://github.com/user-attachments/assets/d1f41935-1d8f-4c36-99e9-6f0ed2a0bdac)
 
+Landing Page - Signed In
+
+![landing-signed-in](https://github.com/user-attachments/assets/bbe6a897-7ed2-48a0-858b-4c7f41f50852)
 
 Itinerary List
 
-<img width="1022" alt="Screenshot 2024-08-20 at 10 13 16 AM" src="https://github.com/user-attachments/assets/618f9380-02c2-4493-9eac-873f1f2afdbb">
+![itinerary-list](https://github.com/user-attachments/assets/cc498012-efe8-48dd-8a9e-da188e5fe58a)
+
+Itinerary Detail
+
+![itinerary-detail](https://github.com/user-attachments/assets/c1fd6c8a-7722-4b99-af0f-33b117462e32)
+
+Itinerary Create
+
+![itinerary-create](https://github.com/user-attachments/assets/ea1cb86c-842f-4d07-9666-4c2e87e9f16f)
+
+Activity Create
+
+![activity-create](https://github.com/user-attachments/assets/130ee12d-be21-4c4c-97c6-e410eadc01b6)
 
 
-Detail Page
-
-<img width="1020" alt="Screenshot 2024-08-20 at 10 13 24 AM" src="https://github.com/user-attachments/assets/27d7f322-5a44-4d03-b2e9-cd9514b147e2">
